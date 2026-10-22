@@ -75,7 +75,7 @@ brain data reveals representational transformations underlying adaptive behavior
 #### 2026
 **35.** Park C, Clarkson KL, Horesh L, **Ito T**, Ram P (2026). Leaner Transformers Can Easily Learn to Cluster. *NeurIPS*. [https://arxiv.org/abs/2610.09760](https://arxiv.org/abs/2610.09760)
 
-**34.** Chakravarthula LN, **Ito T**, Tzalavras A, Cole MW (In press). Network geometry shapes multi-task representational transformations across human cortex. *Nature Neuroscience*. [https://www.biorxiv.org/content/10.1101/2025.03.14.643366](https://www.biorxiv.org/content/10.1101/2025.03.14.643366)
+**34.** Chakravarthula LN, **Ito T**, Tzalavras A, Cole MW (In press). Network geometry shapes the transformation of task representations across the human cortex. *Nature Neuroscience*. [https://www.nature.com/articles/s41593-026-02486-8](https://www.nature.com/articles/s41593-026-02486-8)
 
 **33.** Oh YH, Ann YJ, Lee JJ, **Ito T**, Froudist-Walsh S, Paquola C, Milham MP, Spreng RN, Margulies D, Bernhardt B, Woo CW, Hong SJ (2026). *Nature Neuroscience*. State-dependent signal flow hierarchy in the human cerebral cortex. [https://www.nature.com/articles/s41593-026-02389-8](https://www.nature.com/articles/s41593-026-02389-8)
 
