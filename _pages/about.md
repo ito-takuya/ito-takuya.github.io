@@ -19,7 +19,9 @@ Link to my IBM page: [https://research.ibm.com/people/taku-ito](https://research
 
 ### Research Interest
 
-My research is in AI/ML and computational neuroscience. My interests lie in understanding how neural systems (e.g., artificial neural networks) learn to abstract, reason, and generalize; I am particularly interested in algorithmic reasoning and compositional generalization problems. In the past, I have used neural data analysis and computational modeling to study the neural basis of flexible cognition in humans and non-human primates.
+My research encompasses various topics in AI/ML, computational neuroscience, and quantum error correction.
+I am particularly interested in understanding how to build and train systems that faithfully implement algorithms, with a focus on algorithmic and compositional generalization.
+In the past, I have used neural data analysis and computational modeling to study the neural basis of flexible cognition in humans and non-human primates.
 
 #### Selected ML Papers
 
